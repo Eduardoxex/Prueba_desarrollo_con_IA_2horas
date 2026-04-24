@@ -1,0 +1,32 @@
+{
+  "name": "iniciar",
+  "version": "1.0.0",
+  "description": "Simple",
+  "keywords": [
+    "N/A"
+  ],
+  "homepage": "https://github.com/N/A#readme",
+  "bugs": {
+    "url": "https://github.com/N/A/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/N/A.git"
+  },
+  "license": "ISC",
+  "author": "Luis",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "Test",
+    "dev": "nodemon index.js"
+  },
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "nodemon": "^3.1.14",
+    "pg": "^8.20.0"
+  }
+}
